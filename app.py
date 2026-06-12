@@ -20,7 +20,7 @@ st.set_page_config(
 # TITLE
 # ============================================
 
-st.title("💰 Group Term Life Insurance Premium Calculator")
+st.title("💰 SAS Group Term Life Insurance Premium Calculator")
 
 st.markdown(
     "Upload any insurance Excel file for premium calculation"
